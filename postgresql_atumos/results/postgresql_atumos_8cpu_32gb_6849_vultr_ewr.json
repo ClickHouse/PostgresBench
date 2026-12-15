@@ -1,0 +1,684 @@
+{
+  "system": "PostgreSQL 18 on AtumOS",
+  "date": "2026-12-14",
+  "instance": {
+    "type": "vx1-g-8c-32g-480s",
+    "vcpus": 8,
+    "ram_gb": 32,
+    "instance_storage": "480 GB - Local NVMe",
+    "primary_storage": "NVMe"
+  },
+  "machine": "8vCPU, 32GB RAM",
+  "cluster_size": 1,
+  "tuned": "yes",
+  "comment": "Vanilla PostgreSQL 18.7 on AtumOS 26.04 LTS (Linux 7.0.14-atumos), shared_buffers=8GB, synchronous_commit=on",
+  "cloud": "vultr",
+  "region": "ewr",
+  "ha": {
+    "label": "No HA",
+    "mode": "off",
+    "standbys": 0,
+    "live_settings": {
+      "synchronous_commit": "on",
+      "synchronous_standby_names": null
+    }
+  },
+  "postgres_version": "18.7 (Ubuntu 18.7-1.pgdg24.04+5)",
+  "benchmark": {
+    "tool": "pgbench",
+    "workload": "TPC-B (built-in)",
+    "scale_factor": 6849,
+    "clients": 256,
+    "threads": 16,
+    "duration": 600,
+    "query_mode": "prepared",
+    "interval_seconds": 30
+  },
+  "load": {
+    "load_time_seconds": 310.237
+  },
+  "results": [
+    {
+      "run": 1,
+      "tps": 1443.6187,
+      "transactions": 863284,
+      "failed_transactions": 0,
+      "latency_avg_ms": 177.1271,
+      "latency_stddev_ms": 127.6263,
+      "initial_connection_time_ms": 1720.173,
+      "latency_p95_ms": 418.7400,
+      "latency_p99_ms": 455.7700,
+      "interval_seconds": 30,
+      "timeseries": [
+        {
+          "interval": 0,
+          "elapsed_s": 0,
+          "tps": 1483.2667,
+          "transactions": 44498,
+          "latency_avg_ms": 171.0513,
+          "latency_stddev_ms": 125.4352,
+          "latency_p95_ms": 411.4870,
+          "latency_p99_ms": 454.9730
+        },
+        {
+          "interval": 1,
+          "elapsed_s": 30,
+          "tps": 1482.4333,
+          "transactions": 44473,
+          "latency_avg_ms": 171.6033,
+          "latency_stddev_ms": 124.9220,
+          "latency_p95_ms": 411.9690,
+          "latency_p99_ms": 449.0770
+        },
+        {
+          "interval": 2,
+          "elapsed_s": 60,
+          "tps": 1435.2667,
+          "transactions": 43058,
+          "latency_avg_ms": 178.9236,
+          "latency_stddev_ms": 126.5928,
+          "latency_p95_ms": 415.5020,
+          "latency_p99_ms": 451.7780
+        },
+        {
+          "interval": 3,
+          "elapsed_s": 90,
+          "tps": 1452.8000,
+          "transactions": 43584,
+          "latency_avg_ms": 175.5291,
+          "latency_stddev_ms": 126.7416,
+          "latency_p95_ms": 411.0270,
+          "latency_p99_ms": 445.1860
+        },
+        {
+          "interval": 4,
+          "elapsed_s": 120,
+          "tps": 1471.4333,
+          "transactions": 44143,
+          "latency_avg_ms": 173.4552,
+          "latency_stddev_ms": 126.5915,
+          "latency_p95_ms": 413.1980,
+          "latency_p99_ms": 447.8600
+        },
+        {
+          "interval": 5,
+          "elapsed_s": 150,
+          "tps": 1492.5000,
+          "transactions": 44775,
+          "latency_avg_ms": 171.6381,
+          "latency_stddev_ms": 125.4601,
+          "latency_p95_ms": 405.5820,
+          "latency_p99_ms": 436.7060
+        },
+        {
+          "interval": 6,
+          "elapsed_s": 180,
+          "tps": 1427.6333,
+          "transactions": 42829,
+          "latency_avg_ms": 178.4888,
+          "latency_stddev_ms": 124.7691,
+          "latency_p95_ms": 413.9190,
+          "latency_p99_ms": 450.3880
+        },
+        {
+          "interval": 7,
+          "elapsed_s": 210,
+          "tps": 1504.0333,
+          "transactions": 45121,
+          "latency_avg_ms": 169.9268,
+          "latency_stddev_ms": 124.3522,
+          "latency_p95_ms": 402.4820,
+          "latency_p99_ms": 434.4170
+        },
+        {
+          "interval": 8,
+          "elapsed_s": 240,
+          "tps": 1387.4333,
+          "transactions": 41623,
+          "latency_avg_ms": 184.8893,
+          "latency_stddev_ms": 125.4101,
+          "latency_p95_ms": 417.4820,
+          "latency_p99_ms": 455.1640
+        },
+        {
+          "interval": 9,
+          "elapsed_s": 270,
+          "tps": 1405.1000,
+          "transactions": 42153,
+          "latency_avg_ms": 181.6297,
+          "latency_stddev_ms": 126.7208,
+          "latency_p95_ms": 422.8090,
+          "latency_p99_ms": 453.6800
+        },
+        {
+          "interval": 10,
+          "elapsed_s": 300,
+          "tps": 1378.3333,
+          "transactions": 41350,
+          "latency_avg_ms": 185.6089,
+          "latency_stddev_ms": 125.0264,
+          "latency_p95_ms": 422.8890,
+          "latency_p99_ms": 458.8520
+        },
+        {
+          "interval": 11,
+          "elapsed_s": 330,
+          "tps": 1454.1667,
+          "transactions": 43625,
+          "latency_avg_ms": 174.3782,
+          "latency_stddev_ms": 124.1224,
+          "latency_p95_ms": 415.3270,
+          "latency_p99_ms": 455.5810
+        },
+        {
+          "interval": 12,
+          "elapsed_s": 360,
+          "tps": 1423.2333,
+          "transactions": 42697,
+          "latency_avg_ms": 178.9635,
+          "latency_stddev_ms": 125.7917,
+          "latency_p95_ms": 419.1650,
+          "latency_p99_ms": 457.9160
+        },
+        {
+          "interval": 13,
+          "elapsed_s": 390,
+          "tps": 1472.5000,
+          "transactions": 44175,
+          "latency_avg_ms": 174.5847,
+          "latency_stddev_ms": 127.8051,
+          "latency_p95_ms": 419.2420,
+          "latency_p99_ms": 458.4160
+        },
+        {
+          "interval": 14,
+          "elapsed_s": 420,
+          "tps": 1473.7000,
+          "transactions": 44211,
+          "latency_avg_ms": 174.2120,
+          "latency_stddev_ms": 127.4419,
+          "latency_p95_ms": 419.0910,
+          "latency_p99_ms": 456.7860
+        },
+        {
+          "interval": 15,
+          "elapsed_s": 450,
+          "tps": 1487.0333,
+          "transactions": 44611,
+          "latency_avg_ms": 171.9538,
+          "latency_stddev_ms": 129.9529,
+          "latency_p95_ms": 417.5970,
+          "latency_p99_ms": 453.4290
+        },
+        {
+          "interval": 16,
+          "elapsed_s": 480,
+          "tps": 1362.0667,
+          "transactions": 40862,
+          "latency_avg_ms": 186.4289,
+          "latency_stddev_ms": 133.9927,
+          "latency_p95_ms": 429.0360,
+          "latency_p99_ms": 460.5550
+        },
+        {
+          "interval": 17,
+          "elapsed_s": 510,
+          "tps": 1432.4333,
+          "transactions": 42973,
+          "latency_avg_ms": 179.4548,
+          "latency_stddev_ms": 131.9525,
+          "latency_p95_ms": 428.4230,
+          "latency_p99_ms": 460.5870
+        },
+        {
+          "interval": 18,
+          "elapsed_s": 540,
+          "tps": 1420.8667,
+          "transactions": 42626,
+          "latency_avg_ms": 179.9697,
+          "latency_stddev_ms": 132.6884,
+          "latency_p95_ms": 431.4370,
+          "latency_p99_ms": 470.2660
+        },
+        {
+          "interval": 19,
+          "elapsed_s": 570,
+          "tps": 1329.9000,
+          "transactions": 39897,
+          "latency_avg_ms": 182.9266,
+          "latency_stddev_ms": 135.0766,
+          "latency_p95_ms": 440.9180,
+          "latency_p99_ms": 474.0280
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "tps": 1389.1455,
+      "transactions": 830709,
+      "failed_transactions": 0,
+      "latency_avg_ms": 184.2498,
+      "latency_stddev_ms": 138.9996,
+      "initial_connection_time_ms": 1473.610,
+      "latency_p95_ms": 447.6640,
+      "latency_p99_ms": 486.4200,
+      "interval_seconds": 30,
+      "timeseries": [
+        {
+          "interval": 0,
+          "elapsed_s": 0,
+          "tps": 1399.5333,
+          "transactions": 41986,
+          "latency_avg_ms": 183.0354,
+          "latency_stddev_ms": 138.8617,
+          "latency_p95_ms": 446.6300,
+          "latency_p99_ms": 487.7110
+        },
+        {
+          "interval": 1,
+          "elapsed_s": 30,
+          "tps": 1350.7333,
+          "transactions": 40522,
+          "latency_avg_ms": 189.6769,
+          "latency_stddev_ms": 136.8379,
+          "latency_p95_ms": 449.6690,
+          "latency_p99_ms": 490.0200
+        },
+        {
+          "interval": 2,
+          "elapsed_s": 60,
+          "tps": 1414.3667,
+          "transactions": 42431,
+          "latency_avg_ms": 180.0277,
+          "latency_stddev_ms": 134.3169,
+          "latency_p95_ms": 438.1470,
+          "latency_p99_ms": 477.2070
+        },
+        {
+          "interval": 3,
+          "elapsed_s": 90,
+          "tps": 1406.8667,
+          "transactions": 42206,
+          "latency_avg_ms": 181.7352,
+          "latency_stddev_ms": 136.8573,
+          "latency_p95_ms": 444.6280,
+          "latency_p99_ms": 481.3060
+        },
+        {
+          "interval": 4,
+          "elapsed_s": 120,
+          "tps": 1392.3333,
+          "transactions": 41770,
+          "latency_avg_ms": 182.7338,
+          "latency_stddev_ms": 136.2676,
+          "latency_p95_ms": 440.3880,
+          "latency_p99_ms": 477.9090
+        },
+        {
+          "interval": 5,
+          "elapsed_s": 150,
+          "tps": 1331.2667,
+          "transactions": 39938,
+          "latency_avg_ms": 193.6240,
+          "latency_stddev_ms": 136.1183,
+          "latency_p95_ms": 449.2950,
+          "latency_p99_ms": 486.3260
+        },
+        {
+          "interval": 6,
+          "elapsed_s": 180,
+          "tps": 1354.5333,
+          "transactions": 40636,
+          "latency_avg_ms": 187.5195,
+          "latency_stddev_ms": 135.4355,
+          "latency_p95_ms": 445.2690,
+          "latency_p99_ms": 483.2010
+        },
+        {
+          "interval": 7,
+          "elapsed_s": 210,
+          "tps": 1346.4000,
+          "transactions": 40392,
+          "latency_avg_ms": 189.9437,
+          "latency_stddev_ms": 136.6998,
+          "latency_p95_ms": 450.6340,
+          "latency_p99_ms": 490.0500
+        },
+        {
+          "interval": 8,
+          "elapsed_s": 240,
+          "tps": 1380.6333,
+          "transactions": 41419,
+          "latency_avg_ms": 185.8584,
+          "latency_stddev_ms": 138.4047,
+          "latency_p95_ms": 449.1290,
+          "latency_p99_ms": 488.5470
+        },
+        {
+          "interval": 9,
+          "elapsed_s": 270,
+          "tps": 1336.5333,
+          "transactions": 40096,
+          "latency_avg_ms": 191.5520,
+          "latency_stddev_ms": 140.3745,
+          "latency_p95_ms": 455.0490,
+          "latency_p99_ms": 501.1990
+        },
+        {
+          "interval": 10,
+          "elapsed_s": 300,
+          "tps": 1429.4667,
+          "transactions": 42884,
+          "latency_avg_ms": 178.1446,
+          "latency_stddev_ms": 138.0490,
+          "latency_p95_ms": 444.4550,
+          "latency_p99_ms": 477.5030
+        },
+        {
+          "interval": 11,
+          "elapsed_s": 330,
+          "tps": 1416.5000,
+          "transactions": 42495,
+          "latency_avg_ms": 179.3904,
+          "latency_stddev_ms": 137.9316,
+          "latency_p95_ms": 444.7520,
+          "latency_p99_ms": 480.4630
+        },
+        {
+          "interval": 12,
+          "elapsed_s": 360,
+          "tps": 1469.6000,
+          "transactions": 44088,
+          "latency_avg_ms": 175.2430,
+          "latency_stddev_ms": 139.7115,
+          "latency_p95_ms": 437.8440,
+          "latency_p99_ms": 475.1030
+        },
+        {
+          "interval": 13,
+          "elapsed_s": 390,
+          "tps": 1384.3667,
+          "transactions": 41531,
+          "latency_avg_ms": 182.8732,
+          "latency_stddev_ms": 138.7653,
+          "latency_p95_ms": 449.7490,
+          "latency_p99_ms": 485.6440
+        },
+        {
+          "interval": 14,
+          "elapsed_s": 420,
+          "tps": 1415.6667,
+          "transactions": 42470,
+          "latency_avg_ms": 181.0554,
+          "latency_stddev_ms": 140.4642,
+          "latency_p95_ms": 448.7580,
+          "latency_p99_ms": 486.4880
+        },
+        {
+          "interval": 15,
+          "elapsed_s": 450,
+          "tps": 1382.6000,
+          "transactions": 41478,
+          "latency_avg_ms": 186.3635,
+          "latency_stddev_ms": 140.0225,
+          "latency_p95_ms": 449.8600,
+          "latency_p99_ms": 488.0920
+        },
+        {
+          "interval": 16,
+          "elapsed_s": 480,
+          "tps": 1430.6000,
+          "transactions": 42918,
+          "latency_avg_ms": 177.7835,
+          "latency_stddev_ms": 139.6870,
+          "latency_p95_ms": 443.9980,
+          "latency_p99_ms": 478.9500
+        },
+        {
+          "interval": 17,
+          "elapsed_s": 510,
+          "tps": 1400.6000,
+          "transactions": 42018,
+          "latency_avg_ms": 182.7350,
+          "latency_stddev_ms": 141.6724,
+          "latency_p95_ms": 453.5850,
+          "latency_p99_ms": 490.9280
+        },
+        {
+          "interval": 18,
+          "elapsed_s": 540,
+          "tps": 1396.1667,
+          "transactions": 41885,
+          "latency_avg_ms": 182.4792,
+          "latency_stddev_ms": 144.0130,
+          "latency_p95_ms": 453.0620,
+          "latency_p99_ms": 492.6610
+        },
+        {
+          "interval": 19,
+          "elapsed_s": 570,
+          "tps": 1251.5333,
+          "transactions": 37546,
+          "latency_avg_ms": 196.7401,
+          "latency_stddev_ms": 147.3405,
+          "latency_p95_ms": 461.9470,
+          "latency_p99_ms": 497.9760
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "tps": 1305.1052,
+      "transactions": 781758,
+      "failed_transactions": 0,
+      "latency_avg_ms": 195.6644,
+      "latency_stddev_ms": 531.7004,
+      "initial_connection_time_ms": 1698.742,
+      "latency_p95_ms": 460.2830,
+      "latency_p99_ms": 497.3090,
+      "interval_seconds": 30,
+      "timeseries": [
+        {
+          "interval": 0,
+          "elapsed_s": 0,
+          "tps": 1309.3333,
+          "transactions": 39280,
+          "latency_avg_ms": 192.1405,
+          "latency_stddev_ms": 149.0291,
+          "latency_p95_ms": 461.0090,
+          "latency_p99_ms": 494.6640
+        },
+        {
+          "interval": 1,
+          "elapsed_s": 30,
+          "tps": 1375.1667,
+          "transactions": 41255,
+          "latency_avg_ms": 184.6478,
+          "latency_stddev_ms": 141.7560,
+          "latency_p95_ms": 454.8150,
+          "latency_p99_ms": 491.8170
+        },
+        {
+          "interval": 2,
+          "elapsed_s": 60,
+          "tps": 1442.7333,
+          "transactions": 43282,
+          "latency_avg_ms": 178.6634,
+          "latency_stddev_ms": 143.1760,
+          "latency_p95_ms": 451.1990,
+          "latency_p99_ms": 486.2940
+        },
+        {
+          "interval": 3,
+          "elapsed_s": 90,
+          "tps": 1398.0000,
+          "transactions": 41940,
+          "latency_avg_ms": 181.9250,
+          "latency_stddev_ms": 140.2146,
+          "latency_p95_ms": 450.6190,
+          "latency_p99_ms": 485.9560
+        },
+        {
+          "interval": 4,
+          "elapsed_s": 120,
+          "tps": 1351.8667,
+          "transactions": 40556,
+          "latency_avg_ms": 189.1438,
+          "latency_stddev_ms": 143.2905,
+          "latency_p95_ms": 455.6270,
+          "latency_p99_ms": 495.3750
+        },
+        {
+          "interval": 5,
+          "elapsed_s": 150,
+          "tps": 1371.3333,
+          "transactions": 41140,
+          "latency_avg_ms": 187.3906,
+          "latency_stddev_ms": 141.4597,
+          "latency_p95_ms": 457.2100,
+          "latency_p99_ms": 495.3780
+        },
+        {
+          "interval": 6,
+          "elapsed_s": 180,
+          "tps": 405.2667,
+          "transactions": 12158,
+          "latency_avg_ms": 184.2021,
+          "latency_stddev_ms": 142.8560,
+          "latency_p95_ms": 459.2710,
+          "latency_p99_ms": 491.7430
+        },
+        {
+          "interval": 7,
+          "elapsed_s": 210,
+          "tps": 1046.9667,
+          "transactions": 31409,
+          "latency_avg_ms": 417.2967,
+          "latency_stddev_ms": 2546.2016,
+          "latency_p95_ms": 464.3770,
+          "latency_p99_ms": 524.6350
+        },
+        {
+          "interval": 8,
+          "elapsed_s": 240,
+          "tps": 1364.6000,
+          "transactions": 40938,
+          "latency_avg_ms": 187.1925,
+          "latency_stddev_ms": 143.4560,
+          "latency_p95_ms": 460.6680,
+          "latency_p99_ms": 495.0530
+        },
+        {
+          "interval": 9,
+          "elapsed_s": 270,
+          "tps": 1363.1000,
+          "transactions": 40893,
+          "latency_avg_ms": 187.4837,
+          "latency_stddev_ms": 142.8734,
+          "latency_p95_ms": 458.5860,
+          "latency_p99_ms": 493.5890
+        },
+        {
+          "interval": 10,
+          "elapsed_s": 300,
+          "tps": 1359.6333,
+          "transactions": 40789,
+          "latency_avg_ms": 188.1411,
+          "latency_stddev_ms": 146.9513,
+          "latency_p95_ms": 463.4520,
+          "latency_p99_ms": 502.9230
+        },
+        {
+          "interval": 11,
+          "elapsed_s": 330,
+          "tps": 1332.1333,
+          "transactions": 39964,
+          "latency_avg_ms": 191.7363,
+          "latency_stddev_ms": 145.4717,
+          "latency_p95_ms": 464.7960,
+          "latency_p99_ms": 504.4080
+        },
+        {
+          "interval": 12,
+          "elapsed_s": 360,
+          "tps": 1357.3667,
+          "transactions": 40721,
+          "latency_avg_ms": 187.0913,
+          "latency_stddev_ms": 146.5118,
+          "latency_p95_ms": 466.4780,
+          "latency_p99_ms": 498.0400
+        },
+        {
+          "interval": 13,
+          "elapsed_s": 390,
+          "tps": 1333.2333,
+          "transactions": 39997,
+          "latency_avg_ms": 191.7212,
+          "latency_stddev_ms": 145.6488,
+          "latency_p95_ms": 464.3700,
+          "latency_p99_ms": 504.3030
+        },
+        {
+          "interval": 14,
+          "elapsed_s": 420,
+          "tps": 1375.9667,
+          "transactions": 41279,
+          "latency_avg_ms": 186.7869,
+          "latency_stddev_ms": 146.5585,
+          "latency_p95_ms": 458.1280,
+          "latency_p99_ms": 494.8800
+        },
+        {
+          "interval": 15,
+          "elapsed_s": 450,
+          "tps": 1410.1667,
+          "transactions": 42305,
+          "latency_avg_ms": 181.4937,
+          "latency_stddev_ms": 144.6664,
+          "latency_p95_ms": 457.6340,
+          "latency_p99_ms": 497.2280
+        },
+        {
+          "interval": 16,
+          "elapsed_s": 480,
+          "tps": 1409.1667,
+          "transactions": 42275,
+          "latency_avg_ms": 180.9580,
+          "latency_stddev_ms": 145.5104,
+          "latency_p95_ms": 457.1080,
+          "latency_p99_ms": 491.2500
+        },
+        {
+          "interval": 17,
+          "elapsed_s": 510,
+          "tps": 1357.7333,
+          "transactions": 40732,
+          "latency_avg_ms": 188.6942,
+          "latency_stddev_ms": 147.9396,
+          "latency_p95_ms": 465.4170,
+          "latency_p99_ms": 505.8020
+        },
+        {
+          "interval": 18,
+          "elapsed_s": 540,
+          "tps": 1382.2667,
+          "transactions": 41468,
+          "latency_avg_ms": 184.6254,
+          "latency_stddev_ms": 147.4592,
+          "latency_p95_ms": 462.1650,
+          "latency_p99_ms": 495.7450
+        },
+        {
+          "interval": 19,
+          "elapsed_s": 570,
+          "tps": 1312.5667,
+          "transactions": 39377,
+          "latency_avg_ms": 187.2646,
+          "latency_stddev_ms": 147.4743,
+          "latency_p95_ms": 464.9630,
+          "latency_p99_ms": 501.7960
+        }
+      ]
+    }
+  ]
+}
