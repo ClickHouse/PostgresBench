@@ -1,0 +1,72 @@
+{
+  "system": "ClickHouse Managed Postgres",
+  "date": "2026-12-15",
+  "instance": {
+    "type": "n2-standard-2xlssd",
+    "vcpus": 16,
+    "ram_gb": 64,
+    "instance_storage": "1500 GB - NVMe",
+    "primary_storage": "NVMe"
+  },
+  "machine": "16vCPU, 64GB RAM",
+  "cluster_size": 1,
+  "tuned": "no",
+  "comment": "",
+  "cloud": "gcp",
+  "region": "us-east1",
+  "ha": {
+    "label": "No HA",
+    "mode": "off",
+    "standbys": 0,
+    "live_settings": null
+  },
+  "postgres_version": "19.0 (Ubuntu 19.0-2.pgdg26.04+1)",
+  "benchmark": {
+    "tool": "pgbench",
+    "workload": "TPC-B (built-in)",
+    "scale_factor": 34247,
+    "clients": 256,
+    "threads": 16,
+    "duration": 600,
+    "query_mode": "prepared",
+    "interval_seconds": 30
+  },
+  "load": {
+    "load_time_seconds": 2828.24
+  },
+  "results": [
+    {
+      "run": 1,
+      "tps": 20340.074371,
+      "transactions": 12201164,
+      "failed_transactions": 0,
+      "latency_avg_ms": 12.581,
+      "latency_stddev_ms": 6.681,
+      "initial_connection_time_ms": 329.26,
+      "latency_p95_ms": 22.247,
+      "latency_p99_ms": 37.18
+    },
+    {
+      "run": 2,
+      "tps": 19512.773544,
+      "transactions": 11702575,
+      "failed_transactions": 0,
+      "latency_avg_ms": 13.117,
+      "latency_stddev_ms": 7.205,
+      "initial_connection_time_ms": 322.159,
+      "latency_p95_ms": 24.077,
+      "latency_p99_ms": 39.494
+    },
+    {
+      "run": 3,
+      "tps": 20302.471723,
+      "transactions": 12175813,
+      "failed_transactions": 0,
+      "latency_avg_ms": 12.607,
+      "latency_stddev_ms": 6.691,
+      "initial_connection_time_ms": 338.685,
+      "latency_p95_ms": 22.416,
+      "latency_p99_ms": 37.5
+    }
+  ]
+}
