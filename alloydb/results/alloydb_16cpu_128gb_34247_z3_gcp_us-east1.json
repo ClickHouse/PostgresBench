@@ -1,0 +1,72 @@
+{
+  "system": "AlloyDB",
+  "date": "2026-12-15",
+  "instance": {
+    "type": "z3-highmem-16-highlssd",
+    "vcpus": 16,
+    "ram_gb": 128,
+    "instance_storage": null,
+    "primary_storage": "AlloyDB storage"
+  },
+  "machine": "16vCPU, 128GB RAM",
+  "cluster_size": 1,
+  "tuned": "no",
+  "comment": "",
+  "cloud": "gcp",
+  "region": "us-east1",
+  "ha": {
+    "label": "No HA",
+    "mode": "off",
+    "standbys": 0,
+    "live_settings": null
+  },
+  "postgres_version": "18.6",
+  "benchmark": {
+    "tool": "pgbench",
+    "workload": "TPC-B (built-in)",
+    "scale_factor": 34247,
+    "clients": 256,
+    "threads": 16,
+    "duration": 600,
+    "query_mode": "prepared",
+    "interval_seconds": 30
+  },
+  "load": {
+    "load_time_seconds": 3172.932
+  },
+  "results": [
+    {
+      "run": 1,
+      "tps": 21365.638102,
+      "transactions": 12812672,
+      "failed_transactions": 0,
+      "latency_avg_ms": 11.977,
+      "latency_stddev_ms": 3.291,
+      "initial_connection_time_ms": 464.698,
+      "latency_p95_ms": 16.795,
+      "latency_p99_ms": 21.109
+    },
+    {
+      "run": 2,
+      "tps": 21408.889432,
+      "transactions": 12838926,
+      "failed_transactions": 0,
+      "latency_avg_ms": 11.953,
+      "latency_stddev_ms": 5.048,
+      "initial_connection_time_ms": 459.461,
+      "latency_p95_ms": 16.692,
+      "latency_p99_ms": 22.927
+    },
+    {
+      "run": 3,
+      "tps": 21605.214313,
+      "transactions": 12954543,
+      "failed_transactions": 0,
+      "latency_avg_ms": 11.845,
+      "latency_stddev_ms": 3.621,
+      "initial_connection_time_ms": 516.302,
+      "latency_p95_ms": 16.691,
+      "latency_p99_ms": 21.374
+    }
+  ]
+}

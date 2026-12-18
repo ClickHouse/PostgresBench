@@ -686,6 +686,20 @@
             return `HA – ${standbys} standbys`;
         }
 
+        function getInstanceClass(elem) {
+            const type = elem.instance?.type?.trim();
+            if (!type) return '';
+            if (/perf-optimized-N/i.test(type)) return 'n2';
+            const cleaned = type.replace(/^db[.-]/i, '');
+            const match = cleaned.match(/^([a-z]+\d+[a-z]*)/i);
+            return match ? match[1] : cleaned;
+        }
+
+        function formatMachineLabel(elem) {
+            const instanceClass = getInstanceClass(elem);
+            return instanceClass ? `${instanceClass}, ${elem.machine}` : elem.machine;
+        }
+
         function getPrimaryStorage(elem) {
             return elem.instance?.primary_storage?.trim() ?? null;
         }
@@ -824,7 +838,7 @@
 
         [...new Set(data.map(elem => getCloud(elem)))].sort().map(cloud => {
             let selector = document.createElement('a');
-            const selected = cloud === 'aws';
+            const selected = cloud === 'aws' || cloud === 'gcp';
             selector.className = selected ? 'selector selector-active' : 'selector';
             selector.appendChild(document.createTextNode(cloud));
             clouds.appendChild(selector);
@@ -1112,7 +1126,7 @@
                     const location_suffix = (multiple_clouds || multiple_regions)
                         ? `, ${[multiple_clouds ? getCloud(elem) : null, multiple_regions ? getRegion(elem) : null].filter(Boolean).join(' / ')}`
                         : '';
-                    link.appendChild(document.createTextNode(`${elem.system} (${elem.machine}${dataset_size}${ha_suffix}${storage_suffix}${location_suffix})`));
+                    link.appendChild(document.createTextNode(`${elem.system} (${formatMachineLabel(elem)}${dataset_size}${ha_suffix}${storage_suffix}${location_suffix})`));
                     link.href = "https://github.com/ClickHouse/PostgresBench/blob/main/" + elem.source;
                     link.style.color = `oklch(var(--hashed-link-lightness) 0.2018 ${nameToColor(elem.system.split(' ')[0])})`;
                     note.appendChild(link);
@@ -1334,7 +1348,7 @@
                 const location_suffix = (multiple_clouds || multiple_regions)
                     ? `\n${[multiple_clouds ? getCloud(elem) : null, multiple_regions ? getRegion(elem) : null].filter(Boolean).join(' / ')}`
                     : '';
-                th.appendChild(document.createTextNode(`${elem.system}\n(${elem.machine})${ha_suffix}${storage_suffix}${location_suffix}`));
+                th.appendChild(document.createTextNode(`${elem.system}\n(${formatMachineLabel(elem)})${ha_suffix}${storage_suffix}${location_suffix}`));
                 th.className = 'th-entry';
                 th.dataset.system = elem.system;
                 details_head.appendChild(th);
